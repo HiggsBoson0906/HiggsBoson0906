@@ -162,7 +162,7 @@
 <sub>Peak Rating: 1604</sub>
 </td>
 <td align="center" width="33%">
-<a href="https://leetcode.com/u/Qute_009/"><img src="https://img.shields.io/badge/LEETCODE-1796-1A0D08?style=for-the-badge&amp;logo=leetcode&amp;logoColor=FFA116" alt="LeetCode Rating 1796"/></a>
+<a href="https://leetcode.com/u/Qute_009/"><img src="https://img.shields.io/badge/LEETCODE-1796-1A0D08?style=for-the-badge&amp;logo=leetcode&amp;logoColor=FFA116" alt="LeetCode Knight 1870"/></a>
 <br/><br/>
 <b>1000+ PROBLEMS SOLVED</b><br/>
 <sub>Contest Rating: 1796</sub>
